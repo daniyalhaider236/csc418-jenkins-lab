@@ -14,7 +14,7 @@ pipeline {
     }
 
     triggers {
-        pollSCM('H/2 * * * *')
+        pollSCM('H/2 * * * *')      // Trigger another approval test
     }
 
     stages {
